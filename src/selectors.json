@@ -1,0 +1,18 @@
+{
+  "version": "google@1",
+  "resultsRoot": ["#rso", "#search"],
+  "resultLink": "a[href]",
+  "title": "h3",
+  "card": ["div[data-hveid]", "div.g", "[jscontroller]", "article"],
+  "snippet": [".VwiC3b", ".IsZvec", "[data-sncf]", "[data-content-feature=\"1\"]", ".hgKElc", "div[role=\"text\"]"],
+  "snippetEmphasis": ["em", "b", "strong"],
+  "cite": "cite",
+  "displayedLink": ["cite", "[role=\"text\"] .VuuXrf", ".qLRx3b", ".tjvcx"],
+  "siteName": [".VuuXrf", ".qLRx3b"],
+  "faviconClass": "XNo5Ab",
+  "directUrlAttrs": ["data-curl", "data-surl"],
+  "meta": "meta",
+  "jsonLd": "script[type=\"application/ld+json\"]",
+  "canonical": "link[rel=\"canonical\"]",
+  "image": "img"
+}

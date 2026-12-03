@@ -1,0 +1,20 @@
+web-Extract
+Copyright the web-Extract contributors.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+RESPONSIBLE USE
+- Users must comply with the Terms of Service of every provider they query
+  (e.g. Google, Bing, DuckDuckGo, Mojeek, SearXNG instances, official APIs).
+- The pure parsers and "bring-your-own-fetch" / "bring-your-own-HTML" modes
+  contain no scraping; any fetching is a separate, user-enabled provider.
+- No CAPTCHA solving, proxy lists, or IP rotation are provided.
+- No trademark rights are granted; "compatible" output does not imply
+  affiliation with or endorsement by any provider.
+
+FORK PROVENANCE
+Forks and derivative works must retain clear attribution that the work is a
+fork of this repository (project "web-Extract", original source repo URL in
+ATTRIBUTION.md), and must not remove or hide that attribution. See
+ATTRIBUTION.md. Modifications must be marked; this notice, NOTICE, and LICENSE
+must be preserved.

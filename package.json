@@ -1,0 +1,30 @@
+{
+  "name": "web-extract",
+  "version": "0.1.0",
+  "description": "Extract data from web pages / Google search results into JSON. TypeScript + Playwright.",
+  "type": "module",
+  "bin": {
+    "web-extract": "dist/index.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "test": "npm run build && node --test test.mjs test-offline.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.7.0"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/web-Extract"
+  }
+}
